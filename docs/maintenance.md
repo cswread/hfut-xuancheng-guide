@@ -50,7 +50,7 @@ pnpm run dev
 1. 在 GitHub 上新建公开仓库，名字必须是 `hfut-xuancheng-guide`（与网站配置的 base 一致）。
 2. 把本目录推送到仓库 `main` 分支。
 3. 进入仓库 **Settings → Pages**，把 Source 选为 **GitHub Actions**。
-4. 等 Actions 跑完，网站地址为：`https://你的用户名.github.io/hfut-xuancheng-guide/`
+4. 等 Actions 跑完，网站地址为：`https://cswread.github.io/hfut-xuancheng-guide/`
 
 ## 常见问题
 
