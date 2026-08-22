@@ -5,14 +5,18 @@ export default defineConfig({
   description: '合肥工业大学宣城校区软件工程新生四年规划与校园生活指南',
   lang: 'zh-CN',
   base: '/hfut-xuancheng-guide/',
-  cleanUrls: true,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', href: '/hfut-xuancheng-guide/favicon.svg' }],
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1.0' }]
   ],
+  vite: {
+    resolve: {
+      preserveSymlinks: true
+    }
+  },
   themeConfig: {
-    logo: '/hfut-xuancheng-guide/favicon.svg',
+    logo: '/favicon.svg',
     nav: [
       { text: '首页', link: '/' },
       { text: '宣城', link: '/xuancheng/' },
