@@ -1,0 +1,10 @@
+:root {
+  --vp-font-family-base: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --vp-c-brand-1: #1a56db;
+  --vp-c-brand-2: #1e40af;
+  --vp-c-brand-3: #3b6fd4;
+}
+
+.vp-doc img {
+  border-radius: 8px;
+}
